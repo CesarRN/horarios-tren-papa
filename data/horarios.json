@@ -1,79 +1,7 @@
 {
   "fuente": "https://ssl.renfe.com/gtransit/Fichero_AV_LD/google_transit.zip",
-  "generado": "2026-12-13T17:29:05",
+  "generado": "2026-12-14T18:59:45",
   "ida": {
-    "2026-12-13": [
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Chamartín",
-        "franja": "tarde",
-        "llegada": "16:28",
-        "salida": "14:44"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:22",
-        "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "18:29",
-        "salida": "17:06"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "19:20",
-        "salida": "17:53"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "19:49",
-        "salida": "18:23"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "21:48",
-        "salida": "20:25"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Atocha",
-        "franja": "tarde",
-        "llegada": "23:32",
-        "salida": "21:31"
-      }
-    ],
     "2026-12-14": [
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -81,13 +9,6 @@
         "franja": "mañana",
         "llegada": "08:00",
         "salida": "06:40"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -102,13 +23,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -130,13 +44,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -191,13 +98,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -209,13 +109,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -237,13 +130,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -298,13 +184,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -316,13 +195,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -344,13 +216,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -405,13 +270,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -423,13 +281,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -451,13 +302,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -512,13 +356,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -530,13 +367,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -558,13 +388,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -619,13 +442,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -637,13 +453,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -665,13 +474,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -726,13 +528,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -744,13 +539,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -772,13 +560,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -833,13 +614,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -851,13 +625,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -879,13 +646,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -940,13 +700,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -958,13 +711,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -986,13 +732,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1047,13 +786,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -1065,13 +797,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1093,13 +818,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1154,13 +872,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -1172,13 +883,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1200,13 +904,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1261,13 +958,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -1279,13 +969,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1307,13 +990,6 @@
         "franja": "tarde",
         "llegada": "16:22",
         "salida": "14:55"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "tarde",
-        "llegada": "16:51",
-        "salida": "15:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1368,13 +1044,6 @@
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "11:01",
-        "salida": "09:21"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
         "estacion_origen": "Madrid-Atocha",
         "franja": "mañana",
         "llegada": "11:32",
@@ -1386,13 +1055,6 @@
         "franja": "mañana",
         "llegada": "11:01",
         "salida": "09:36"
-      },
-      {
-        "estacion_destino": "El Herradón - La Cañada",
-        "estacion_origen": "Madrid-Príncipe Pío",
-        "franja": "mañana",
-        "llegada": "13:48",
-        "salida": "12:08"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1420,7 +1082,86 @@
         "estacion_origen": "Madrid-Príncipe Pío",
         "franja": "tarde",
         "llegada": "16:51",
-        "salida": "15:08"
+        "salida": "15:25"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "tarde",
+        "llegada": "18:29",
+        "salida": "17:06"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "tarde",
+        "llegada": "19:20",
+        "salida": "17:53"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "tarde",
+        "llegada": "19:49",
+        "salida": "18:23"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "tarde",
+        "llegada": "21:48",
+        "salida": "20:25"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Atocha",
+        "franja": "tarde",
+        "llegada": "23:32",
+        "salida": "21:31"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "mañana",
+        "llegada": "08:00",
+        "salida": "06:40"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Atocha",
+        "franja": "mañana",
+        "llegada": "11:32",
+        "salida": "09:25"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "mañana",
+        "llegada": "11:01",
+        "salida": "09:36"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "mañana",
+        "llegada": "13:48",
+        "salida": "12:25"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Chamartín",
+        "franja": "tarde",
+        "llegada": "16:28",
+        "salida": "14:44"
+      },
+      {
+        "estacion_destino": "El Herradón - La Cañada",
+        "estacion_origen": "Madrid-Príncipe Pío",
+        "franja": "tarde",
+        "llegada": "16:22",
+        "salida": "14:55"
       },
       {
         "estacion_destino": "El Herradón - La Cañada",
@@ -1468,64 +1209,6 @@
   },
   "limite_tarde": "14:00",
   "vuelta": {
-    "2026-12-13": [
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
-      },
-      {
-        "estacion_destino": "Madrid-Chamartín",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "15:06",
-        "salida": "13:30"
-      },
-      {
-        "estacion_destino": "Madrid-Chamartín",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:06",
-        "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "20:41",
-        "salida": "19:11"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "21:42",
-        "salida": "20:20"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "23:40",
-        "salida": "21:57"
-      }
-    ],
     "2026-12-14": [
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1559,13 +1242,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -1575,13 +1251,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1610,13 +1279,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1680,13 +1342,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -1696,13 +1351,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1731,13 +1379,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1801,13 +1442,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -1817,13 +1451,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1852,13 +1479,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1922,13 +1542,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -1938,13 +1551,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -1973,13 +1579,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2043,13 +1642,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2059,13 +1651,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2094,13 +1679,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2164,13 +1742,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2180,13 +1751,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2215,13 +1779,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2285,13 +1842,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2301,13 +1851,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2336,13 +1879,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2406,13 +1942,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2422,13 +1951,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2457,13 +1979,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2527,13 +2042,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2543,13 +2051,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2578,13 +2079,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2648,13 +2142,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2664,13 +2151,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2699,13 +2179,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2769,13 +2242,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2785,13 +2251,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2820,13 +2279,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2890,13 +2342,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -2906,13 +2351,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -2941,13 +2379,6 @@
         "franja": "tarde",
         "llegada": "17:06",
         "salida": "15:33"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "tarde",
-        "llegada": "17:51",
-        "salida": "16:04"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -3011,13 +2442,6 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "mañana",
-        "llegada": "12:13",
-        "salida": "10:25"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
         "llegada": "11:55",
         "salida": "10:25"
       },
@@ -3027,13 +2451,6 @@
         "franja": "mañana",
         "llegada": "12:40",
         "salida": "11:13"
-      },
-      {
-        "estacion_destino": "Madrid-Príncipe Pío",
-        "estacion_origen": "El Herradón - La Cañada",
-        "franja": "mañana",
-        "llegada": "13:02",
-        "salida": "11:18"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
@@ -3067,8 +2484,101 @@
         "estacion_destino": "Madrid-Príncipe Pío",
         "estacion_origen": "El Herradón - La Cañada",
         "franja": "tarde",
-        "llegada": "17:51",
+        "llegada": "17:29",
         "salida": "16:04"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "tarde",
+        "llegada": "20:41",
+        "salida": "19:11"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "tarde",
+        "llegada": "21:42",
+        "salida": "20:20"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "tarde",
+        "llegada": "23:40",
+        "salida": "21:57"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "07:43",
+        "salida": "06:12"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "08:11",
+        "salida": "06:45"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "09:28",
+        "salida": "07:57"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "11:26",
+        "salida": "10:01"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "11:55",
+        "salida": "10:25"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "12:40",
+        "salida": "11:13"
+      },
+      {
+        "estacion_destino": "Madrid-Príncipe Pío",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "12:40",
+        "salida": "11:18"
+      },
+      {
+        "estacion_destino": "Madrid-Chamartín",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "mañana",
+        "llegada": "15:06",
+        "salida": "13:30"
+      },
+      {
+        "estacion_destino": "Madrid-Chamartín",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "tarde",
+        "llegada": "16:51",
+        "salida": "15:15"
+      },
+      {
+        "estacion_destino": "Madrid-Chamartín",
+        "estacion_origen": "El Herradón - La Cañada",
+        "franja": "tarde",
+        "llegada": "17:06",
+        "salida": "15:33"
       },
       {
         "estacion_destino": "Madrid-Príncipe Pío",
